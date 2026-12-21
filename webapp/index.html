@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JEV 实验台（大白话版）</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo">J</div>
+    <div>
+      <h1>JEV 实验台</h1>
+      <p class="sub">用大白话看懂：给了什么材料、问了什么问题、模型怎么答、规则怎么分。所有记录都是本机小模型真实跑出来的。</p>
+    </div>
+  </div>
+  <div class="status"><span id="kevPill" class="pill">正在检查本地模型…</span><span id="traceCount" class="pill ghost"></span></div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-tab="overview" class="active">① 先看说明</button>
+  <button data-tab="lab">② 自己试一试</button>
+  <button data-tab="traces">③ 全部问答记录</button>
+  <button data-tab="truth">④ 工单分拣实验</button>
+  <button data-tab="guard">⑤ 安全拦截实验</button>
+  <button data-tab="cite">⑥ 引文核对实验</button>
+  <button data-tab="eval">⑦ 评测评分板</button>
+  <button data-tab="process">⑧ 过程流水账</button>
+</nav>
+<main id="app">
+  <section id="tab-overview" class="tab active"></section>
+  <section id="tab-lab" class="tab"></section>
+  <section id="tab-traces" class="tab"></section>
+  <section id="tab-truth" class="tab"></section>
+  <section id="tab-guard" class="tab"></section>
+  <section id="tab-cite" class="tab"></section>
+  <section id="tab-eval" class="tab"></section>
+  <section id="tab-process" class="tab"></section>
+</main>
+<div id="toast" class="toast"></div>
+<script src="zh_map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

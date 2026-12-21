@@ -1,0 +1,10 @@
+{
+  "is_refund_request": {"type": "noul", "instructions": "Does the customer ask for a refund or for money back?"},
+  "is_shipping_issue": {"type": "noul", "instructions": "Does the customer report a delivery problem such as a late, lost, or misdelivered package?"},
+  "is_billing_issue": {"type": "noul", "instructions": "Does the customer report a charge, invoice, or payment problem?"},
+  "mentions_duplicate_charge": {"type": "noul", "instructions": "Does the message say the card was charged more than once for the same order?"},
+  "is_angry": {"type": "noul", "instructions": "Does the customer sound angry or threatening?"},
+  "needs_human": {"type": "noul", "instructions": "Does the customer explicitly ask for a human, or threaten legal action?"},
+  "issue_type": {"type": "choice", "instructions": "Which team should handle this message?", "criteria": {"returns": "Exchanges, refunds, wrong or damaged items", "shipping": "Delivery status, delays, lost packages", "billing": "Charges, invoices, payment problems", "account": "Login, password, profile, or account access"}},
+  "urgency": {"type": "score", "instructions": "How urgent does this message seem?", "criteria": ["can wait a few days", "needs attention this week", "needs attention today", "right now"]}
+}
